@@ -93,3 +93,5 @@ Modifying Velodyne Driver `velodyne_driver/nodelet_manager.launch`
 
 </launch>
 ```
+
+![](https://ibb.co/gZH8ky)
